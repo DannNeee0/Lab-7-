@@ -52,7 +52,7 @@ print('Максимальное число:', D)
 #3
 print('ЗАДАНИЕ 3')
 def sorrt(A, B):
-    print(A, end = '\n')
+    print(A, end = ' ')
     if A == B:
         return
     if A < B:
